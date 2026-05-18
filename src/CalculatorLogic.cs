@@ -73,7 +73,7 @@ namespace Kalkulator
         }
 
         // fungi untuk formation percengt
-        public void Percentange()
+        public void Percentage()
         {
             float val = float.Parse(CurrentDisplay) /100;
             CurrentDisplay = FormatNumber(val);
